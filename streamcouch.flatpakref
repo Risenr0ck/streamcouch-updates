@@ -1,0 +1,9 @@
+[Flatpak Ref]
+Name=io.github.streamcouch.StreamCouch
+Branch=master
+Title=StreamCouch
+Url=https://risenr0ck.github.io/streamcouch-updates/
+SuggestRemoteName=streamcouch
+GPGKey=mDMEaypv4BYJKwYBBAHaRw8BAQdA/t6uJ6yiAQK/dja45YEtsQvvv6hayxlG4Q+dlR4h52G0O1N0cmVhbUNvdWNoIChtaXNlcyDDoCBqb3VyIGxvY2FsZXMpIDxzdHJlYW1jb3VjaEBsb2NhbGhvc3Q+iJAEExYKADgWIQQNG4B6RncVGnkJPkWaXmcSu4Z8kwUCaypv4AIbAwULCQgHAgYVCgkICwIEFgIDAQIeAQIXgAAKCRCaXmcSu4Z8k3osAPwKeoSPltEuS86J2tYCDE/8S5H16ZRK/U7LLj2DIOn6NAEAy+8kYNZcAfl7IrqOA1ZgTrA7X9N7zHZ/N714/D8uLw0=
+RuntimeRepo=https://dl.flathub.org/repo/flathub.flatpakrepo
+IsRuntime=false
